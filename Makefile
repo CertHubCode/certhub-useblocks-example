@@ -243,7 +243,7 @@ generate-techdoc-models: filter-techdoc-schema
 		--use-standard-collections \
 		--use-union-operator \
 		--collapse-root-models \
-		--target-python-version 3.12
+		--target-python-version 3.13
 
 generate-records-models: filter-records-schema
 	mkdir -p $(RECORDS_MODEL_DIR)
@@ -256,7 +256,7 @@ generate-records-models: filter-records-schema
 		--use-standard-collections \
 		--use-union-operator \
 		--collapse-root-models \
-		--target-python-version 3.12
+		--target-python-version 3.13
 
 generate-api: generate-techdoc-client generate-records-client generate-tracer-client \
 	generate-techdoc-models generate-records-models
