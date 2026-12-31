@@ -4,7 +4,7 @@ version = "0.0.7"
 description = "Cadence — CertHub SaMD Engineering Loop: Sterilisator 20A with Sphinx-Needs / CodeLinks / Test-Reports"
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 dependencies = [
     "pydantic>=2.10,<3",
     "httpx>=0.27,<1",
@@ -42,11 +42,13 @@ package = true
 default-groups = []
 # Security floors for transitive deps (Dependabot alerts): Pillow via matplotlib /
 # sphinx-needs[plotting]; certifi + urllib3 via requests; black via datamodel-code-generator.
+# docutils via sphinx (GHSA-c3cf-rq9c-2hg9, GHSA-v94f-35v7-v735).
 constraint-dependencies = [
     "pillow>=13.0.0",
     "certifi>=2026.10.18",
     "urllib3>=2.8.0",
     "black>=26.10.1",
+    "docutils>=0.23.1",
 ]
 
 [tool.pytest.ini_options]
@@ -59,7 +61,7 @@ addopts = "-q"
 junit_family = "xunit1"
 
 [tool.ruff]
-target-version = "py312"
+target-version = "py313"
 exclude = [
     "certhub/certhub_connector/api/clients",
     "certhub/certhub_connector/api/api_models",

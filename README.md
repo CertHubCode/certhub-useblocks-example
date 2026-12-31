@@ -64,7 +64,7 @@ from real Git work. Commercial useblocks products (ubCode, ubTrace) are optional
 
 ## Prerequisites
 
-- Python 3.12+
+- Python 3.13+
 - [uv](https://docs.astral.sh/uv/)
 - Optional: PlantUML on PATH (or `make ensure-plantuml`) for needflow graphs
 - A CertHub API key only when you **sync** or **push** a Release Record — [create one in Settings → API Keys](https://docs.certhub.de/api/getting-started)

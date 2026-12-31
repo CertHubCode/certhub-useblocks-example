@@ -14,7 +14,7 @@ cp .env.example .env   # CERTHUB_API_KEY — https://docs.certhub.de/api/getting
 make sync && make show
 ```
 
-Python 3.12+ and [uv](https://docs.astral.sh/uv/) are required.
+Python 3.13+ and [uv](https://docs.astral.sh/uv/) are required.
 
 ## What belongs where
 
